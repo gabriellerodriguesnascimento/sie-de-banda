@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>System of a Down — O Guia Definitivo</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Metal+Mania&family=Oswald:wght@300;400;600;700&family=Roboto&display=swap" rel="stylesheet">
+
+<style>
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 80px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: linear-gradient(135deg,#0a0a0a 0%,#1a0000 25%,#2d0000 50%,#1a0000 75%,#0a0a0a 100%);
+  background-attachment: fixed;
+  min-height: 100vh;
+  font-family: 'Roboto', sans-serif;
+  color: #e8e0d0;
+  line-height: 1.75;
+}
+
+h1, h2 {
+  font-family: 'Metal Mania', cursive;
+  color: #ff3333;
+  text-shadow: 0 0 12px rgba(255,51,51,.5);
+}
+
+h3 {
+  font-family: 'Oswald', sans-serif;
+  color: #ffaa00;
+}
+
+a { color:#ff4444; text-decoration:none; }
+a:hover { color:#ffaa00; }
+
+.container {
+  max-width:1100px;
+  margin:auto;
+  padding:0 24px;
+}
+
+.section {
+  padding:100px 0;
+}
+
+.section-dark { background: rgba(0,0,0,.55); }
+.section-mid { background: rgba(30,0,0,.45); }
+
+/* HEADER */
+.site-header {
+  background: linear-gradient(#000,#1a0000);
+  border-bottom:3px solid #cc0000;
+  padding:20px 0;
+  position: sticky;
+  top:0;
+  z-index:1000;
+}
+
+.header-inner {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+.logo-title {
+  font-size:3rem;
+}
+
+.logo-subtitle {
+  color:#888;
+  letter-spacing:6px;
+}
+
+.main-nav {
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.main-nav a {
+  padding:8px 18px;
+  border:1px solid #550000;
+  background: rgba(80,0,0,.3);
+  transition:.3s;
+}
+
+.main-nav a:hover {
+  background: rgba(200,0,0,.5);
+}
+
+/* HERO (CORRIGIDO) */
+.hero {
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  background: linear-gradient(rgba(0,0,0,.9),rgba(80,0,0,.6),rgba(0,0,0,.9));
+}
+
+.hero-content {
+  max-width:700px;
+  padding:40px;
+}
+
+.hero-headline {
+  font-size:3rem;
+  margin-bottom:20px;
+}
+
+.hero-sub {
+  margin-bottom:30px;
+}
+
+.btn-hero {
+  display:inline-block;
+  margin-top:10px;
+  padding:14px 40px;
+  border:2px solid #ff3333;
+  background: linear-gradient(135deg,#880000,#cc0000);
+  color:#fff;
+  transition:.3s;
+}
+
+.btn-hero:hover {
+  transform: translateY(-2px);
+}
+
+/* GRID */
+.sobre-grid {
+  display:grid;
+  grid-template-columns:1fr 380px;
+  gap:40px;
+}
+
+.sobre-card {
+  background: rgba(20,0,0,.7);
+  padding:28px;
+  border-left:5px solid #ff3333;
+}
+
+.ficha-list {
+  list-style:none;
+}
+
+.ficha-list li {
+  padding:8px;
+  border-bottom:1px solid rgba(100,0,0,.3);
+}
+
+/* TABELA */
+.discografia-table {
+  width:100%;
+  border-collapse:collapse;
+}
+
+.discografia-table td,
+.discografia-table th {
+  padding:12px;
+  border:1px solid rgba(80,0,0,.3);
+}
+
+/* LISTA */
+.curiosidades-list {
+  list-style:none;
+}
+
+.curiosidades-list li {
+  padding:16px;
+  margin-bottom:10px;
+  border-left:4px solid #cc0000;
+  background: rgba(20,0,0,.5);
+}
+
+/* FOOTER */
+.site-footer {
+  text-align:center;
+  padding:40px;
+  background:#000;
+}
+
+/* RESPONSIVO */
+@media(max-width:768px){
+  .sobre-grid { grid-template-columns:1fr; }
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <h1 class="logo-title">System of a Down</h1>
+    <p class="logo-subtitle">SOAD — Desde 1994</p>
+
+    <nav class="main-nav">
+      <a href="#sobre">Sobre</a>
+      <a href="#historia">História</a>
+      <a href="#membros">Membros</a>
+      <a href="#discografia">Discografia</a>
+      <a href="#curiosidades">Curiosidades</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h2 class="hero-headline">A Voz que Sacudiu o Metal</h2>
+
+    <p class="hero-sub">
+      Quatro armênio-americanos que transformaram política em arte pesada.
+    </p>
+
+    <a href="#historia" class="btn-hero">Conheça a História</a>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre" class="section section-dark">
+  <div class="container">
+    <h2>Sobre</h2>
+
+    <div class="sobre-grid">
+      <p>
+        System of a Down é uma banda de metal alternativo formada em 1994,
+        conhecida por sua sonoridade única e forte posicionamento político.
+      </p>
+
+      <div class="sobre-card">
+        <h3>Ficha Técnica</h3>
+        <ul class="ficha-list">
+          <li>Origem: EUA</li>
+          <li>Fundação: 1994</li>
+          <li>Álbuns: 5</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HISTORIA -->
+<section id="historia" class="section section-mid">
+  <div class="container">
+    <h2>História</h2>
+    <p>
+      A banda surgiu em Glendale e atingiu sucesso global com Toxicity (2001).
+    </p>
+  </div>
+</section>
+
+<!-- MEMBROS -->
+<section id="membros" class="section section-dark">
+  <div class="container">
+    <h2>Membros</h2>
+    <p>Serj Tankian — vocal</p>
+    <p>Daron Malakian — guitarra</p>
+    <p>Shavo Odadjian — baixo</p>
+    <p>John Dolmayan — bateria</p>
+  </div>
+</section>
+
+<!-- DISCOGRAFIA -->
+<section id="discografia" class="section section-mid">
+  <div class="container">
+    <h2>Discografia</h2>
+
+    <table class="discografia-table">
+      <tr><th>Álbum</th><th>Ano</th></tr>
+      <tr><td>Toxicity</td><td>2001</td></tr>
+      <tr><td>Mezmerize</td><td>2005</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- CURIOSIDADES -->
+<section id="curiosidades" class="section section-dark">
+  <div class="container">
+    <h2>Curiosidades</h2>
+
+    <ul class="curiosidades-list">
+      <li>Todos os membros têm origem armênia</li>
+      <li>Banda politicamente ativa</li>
+      <li>Grammy com B.Y.O.B.</li>
+    </ul>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <p>© 2026 — System of a Down</p>
+</footer>
+
+</body>
+</html>
+
